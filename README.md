@@ -113,7 +113,11 @@
 </p>
 
 <p align="center">
-  <img src="pics/App-1-1.png" alt="Главное окно с дополнительными опциями" width="82%">
+  <img src="pics/App-1-1.png" alt="Главное окно с дополнительными опциями и кнопкой MIC" width="82%">
+</p>
+
+<p align="center">
+  <img src="pics/App-5.png" alt="Окно микрофона: устройство записи, уровень, мостик" width="48%">
 </p>
 
 <p align="center">
