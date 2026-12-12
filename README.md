@@ -39,8 +39,8 @@
 
 | Компонент | Версия |
 |---|---|
-| Прошивка | **3.0.1** (предыдущая — 3.0.0) |
-| Приложение | **3.1.3** |
+| Прошивка | **3.0.1** |
+| Приложение | **3.1.4** |
 
 ## Скачать
 
@@ -118,9 +118,9 @@
 
 | Файл | Что это | Размер |
 |---|---|---|
-| [CAT-R9OFG-OmniRig-Client_3.1.3.msi](app/CAT-R9OFG-OmniRig-Client_3.1.3.msi) | установщик MSI (ярлыки, проверка .NET 4.8 и OmniRig) | 668 КБ |
-| [CAT-R9OFG-OmniRig-Client_3.1.3.exe](app/CAT-R9OFG-OmniRig-Client_3.1.3.exe) | портативная версия: один файл (NAudio и шрифт внутри) | 1,1 МБ |
-| [CAT-R9OFG-OmniRig-Client_3.1.3.zip](app/CAT-R9OFG-OmniRig-Client_3.1.3.zip) | портативная версия одним архивом: exe, `CAT_R9OFG.ini`, README | 331 КБ |
+| [CAT-R9OFG-OmniRig-Client_3.1.4.msi](app/CAT-R9OFG-OmniRig-Client_3.1.4.msi) | установщик MSI (ярлыки, проверка .NET 4.8 и OmniRig) | 672 КБ |
+| [CAT-R9OFG-OmniRig-Client_3.1.4.exe](app/CAT-R9OFG-OmniRig-Client_3.1.4.exe) | портативная версия: один файл (NAudio и шрифт внутри) | 1,1 МБ |
+| [CAT-R9OFG-OmniRig-Client_3.1.4.zip](app/CAT-R9OFG-OmniRig-Client_3.1.4.zip) | портативная версия одним архивом: exe, `CAT_R9OFG.ini`, README | 341 КБ |
 
 <p align="center">
   <img src="pics/App-1.png" alt="Главное окно: частота, режим, S-метр" width="48%">
