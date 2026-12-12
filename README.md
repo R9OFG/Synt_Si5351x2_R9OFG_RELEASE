@@ -118,7 +118,7 @@
 
 | Файл | Что это | Размер |
 |---|---|---|
-| [CAT-R9OFG-OmniRig-Client_3.1.3.msi](app/CAT-R9OFG-OmniRig-Client_3.1.3.msi) | установщик MSI (ярлыки, проверка .NET 4.8 и OmniRig) | 668 КБ |
+| [CAT-R9OFG-OmniRig-Client_3.1.3.msi](app/CAT-R9OFG-OmniRig-Client_3.1.3.msi) | установщик MSI (ярлыки, проверка .NET 4.8 и OmniRig) | 664 КБ |
 | [CAT-R9OFG-OmniRig-Client_3.1.3.exe](app/CAT-R9OFG-OmniRig-Client_3.1.3.exe) | портативная версия: один файл (NAudio и шрифт внутри) | 1,1 МБ |
 | [CAT-R9OFG-OmniRig-Client_3.1.3.zip](app/CAT-R9OFG-OmniRig-Client_3.1.3.zip) | портативная версия одним архивом: exe, `CAT_R9OFG.ini`, README | 331 КБ |
 
