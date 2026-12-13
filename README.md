@@ -119,6 +119,7 @@
 | Файл | Что это | Размер |
 |---|---|---|
 | [CAT-R9OFG-OmniRig-Client_3.1.4.zip](app/CAT-R9OFG-OmniRig-Client_3.1.4.zip) | портативная версия одним архивом: exe, `CAT_R9OFG.ini`, README | 341 КБ |
+| [CAT-R9OFG-OmniRig-Client_3.1.4.msi](app/installer/CAT-R9OFG-OmniRig-Client_3.1.4.msi) | установщик MSI (ярлыки, проверка .NET 4.8 и OmniRig) | 672 КБ |
 
 <p align="center">
   <img src="pics/App-1.png" alt="Главное окно: частота, режим, S-метр" width="48%">
